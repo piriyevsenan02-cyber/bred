@@ -1,0 +1,40 @@
+body{
+    background-color: rgb(123, 255, 0);
+    margin: 10% 40%;
+}
+.login-tab{
+    background-color: white;
+    width: 300px;
+    height: 400px;
+    padding: 10px;
+
+}
+.login-tab h1{
+font-size: 30px;
+border-bottom: 1px solid rgb(0, 0, 0);
+}
+#login-form label input{
+    width: 100%;
+    outline: none;
+    margin-bottom: 10px;
+}
+
+#login-form #submit input{
+display: flex;
+margin: 20px auto;
+background-color: blue;
+border: none;
+color: white;
+padding: 10px ;
+border-radius: 7px;
+}
+.login-tab a{
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+    color: blue;
+}
+.login-tab #check input{
+    width: 10px;
+}
